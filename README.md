@@ -1,1 +1,0 @@
-# Sneakers-Product-Card
